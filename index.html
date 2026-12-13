@@ -7,7 +7,13 @@
 <meta name="claude:search" content="A space-themed math practice game for kids: answer addition, subtraction, times-table and division questions on a big number pad to fly a rocket past the clouds, the Moon and the planets. Timed 60-second rounds with combos and high scores, a relaxed practice mode with hints, a tricky-facts review, badges, unlockable rocket colours and real-prize goals set by a grown-up behind a PIN. Like a math facts drill or flashcard arcade game.">
 <meta name="theme-color" content="#0b1230">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="icon" href="icon-512.png" sizes="512x512">
+<link rel="apple-touch-icon" href="icon-512.png">
+<meta property="og:title" content="Rocket Math">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ecrespy.github.io/rocket-math/icon-512.png">
+<meta property="og:image:width" content="512"><meta property="og:image:height" content="512">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -749,7 +755,7 @@ $('#pinPad').addEventListener('click',e=>{const b=e.target.closest('button');if(
 $('#pinCancel').addEventListener('click',closePin);
 $('#pinChange').addEventListener('click',()=>openPin('set1'));
 
-const APP_VER='2026.12.13-1';
+const APP_VER='2026.12.13-2';
 function boot(h){D=load(h);if(D.name==='Pilot')D.name='Zoey';if(!paintOK(D.paint))D.paint=0;paint();goHome()}
 window.claude?.hot?.snapshot?.(()=>D);
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
